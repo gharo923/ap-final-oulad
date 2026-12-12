@@ -1,0 +1,7 @@
+# Datos de OULAD: se descargan aparte (studentVle.csv supera el límite de GitHub)
+datos/*
+!datos/.gitkeep
+# Se genera al correr la notebook 1
+modelo/
+__pycache__/
+.ipynb_checkpoints/

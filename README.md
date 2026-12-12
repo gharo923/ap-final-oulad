@@ -39,7 +39,9 @@ Validación del modelo final dentro de train: AUC 0,793 dejando afuera una prese
 ```
 ├── 01_entrenamiento_modelo_final.ipynb   # construye el dataset, entrena y guarda el modelo
 ├── 02_aplicacion_modelo_test.ipynb       # aplica el modelo a 2014J y calcula las métricas
-├── oulad_features.py                     # construcción de features (compartida por ambas)
+├── 03_graficos_presentacion.ipynb        # (complementaria) reproduce los gráficos de la presentación
+├── oulad_features.py                     # construcción de features (compartida)
+├── graficos/                             # gráficos de la presentación
 ├── requirements.txt
 └── datos/                                # acá van los CSV de OULAD (no incluidos)
 ```
@@ -50,7 +52,7 @@ Validación del modelo final dentro de train: AUC 0,793 dejando afuera una prese
 2. **Entorno.**
    - Local: `pip install -r requirements.txt`.
    - Google Colab: ejecutar `!git clone https://github.com/gharo923/ap-final-oulad` y `%cd ap-final-oulad`, y subir los CSV a `datos/`.
-3. **Ejecución.** Correr `01_entrenamiento_modelo_final.ipynb` (genera `modelo/`) y después `02_aplicacion_modelo_test.ipynb`.
+3. **Ejecución.** Correr `01_entrenamiento_modelo_final.ipynb` (genera `modelo/`) y después `02_aplicacion_modelo_test.ipynb`. Opcionalmente, `03_graficos_presentacion.ipynb` regenera los gráficos de la presentación (requiere además `xgboost` y `lightgbm`, que ya vienen en Colab).
 
 **Versiones.** La versión de scikit-learn no se fija a propósito. La versión usada queda registrada en `modelo/metadata_modelo.json`. Entre versiones de scikit-learn, HistGradientBoosting puede variar levemente: por ejemplo, con 1.9.1 la precisión en el top 20% da 78,2%, contra 77,9% en Colab, con el mismo AUC de 0,769.
 

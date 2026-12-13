@@ -39,7 +39,7 @@ Validación del modelo final dentro de train: AUC 0,793 dejando afuera una prese
 ```
 ├── 01_entrenamiento_modelo_final.ipynb   # construye el dataset, entrena y guarda el modelo
 ├── 02_aplicacion_modelo_test.ipynb       # aplica el modelo a 2014J y calcula las métricas
-├── 03_graficos_presentacion.ipynb        # (complementaria) reproduce los gráficos de la presentación
+├── 03_graficos_presentacion.ipynb        # (complementaria) gráficos + análisis de robustez
 ├── oulad_features.py                     # construcción de features (compartida)
 ├── graficos/                             # gráficos de la presentación
 ├── requirements.txt

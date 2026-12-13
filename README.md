@@ -10,7 +10,7 @@ En un curso online, ¿se puede identificar **al día 28** qué estudiantes inscr
 - **Unidad de análisis:** estudiante × módulo × presentación.
 - **Target:** `1` si el resultado final es *Fail* o *Withdrawn* (con baja posterior al día 28), `0` si es *Pass* o *Distinction*.
 - **Población:** estudiantes inscriptos y sin baja al día 28.
-- **Regla operativa:** los tutores contactan al 20% de cada cohorte con mayor riesgo estimado.
+- **Regla operativa:** los tutores contactan al 20% de los alumnos con mayor riesgo estimado de cada presentación (supuesto de capacidad; ver `DECISIONES.md`, D09).
 
 ## Modelo final
 
@@ -32,7 +32,9 @@ Partición temporal: entrenamiento con 2013B, 2013J y 2014B (18.303 filas); **te
 | v2b | Logística L1, features relativas | 0,750 | 73,4% | 1,83 |
 | **v3 (final)** | **HistGB + puntualidad** | **0,769** | **77,9%** | **1,94** |
 
-Validación del modelo final dentro de train: AUC 0,793 dejando afuera una presentación por vez, y 0,791 entrenando con 2013 y validando en 2014B.
+Validación del modelo final dentro de train: AUC 0,792 dejando afuera una presentación por vez, y 0,791 entrenando con 2013 y validando en 2014B. En test: AUC 0,769 (IC 95%: 0,759–0,779).
+
+**Las decisiones del trabajo, sus criterios y un glosario de términos están en [`DECISIONES.md`](DECISIONES.md).**
 
 ## Estructura
 
@@ -43,6 +45,7 @@ Validación del modelo final dentro de train: AUC 0,793 dejando afuera una prese
 ├── oulad_features.py                     # construcción de features (compartida)
 ├── graficos/                             # gráficos de la presentación
 ├── requirements.txt
+├── DECISIONES.md                         # bitácora de decisiones y glosario
 └── datos/                                # acá van los CSV de OULAD (no incluidos)
 ```
 
